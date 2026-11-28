@@ -46,3 +46,4 @@ h1{font-size:clamp(60px,10.5vw,150px)}
 .ringw{display:grid;justify-items:center;gap:2px;font-size:11px;color:var(--silver);text-align:center}.ringw b{font:700 18px Unbounded,sans-serif;color:var(--ink)}
 @media (prefers-reduced-motion:reduce){.st li{transition:none}.wa{animation:none}}
 .nogl #c,.nogl #scroll,.nogl #sun,.nogl #rail,.nogl .tg,.nogl body::after{display:none}.nogl .pn{position:static;opacity:1!important;visibility:visible!important;transform:none!important;padding:48px 22px;background:none}.nogl body::before{content:'The 3D experience needs WebGL. Showing the plain version.';display:block;padding:14px 22px;font-size:13px;color:var(--silver)}
+.small a{color:var(--ink);text-decoration:underline}

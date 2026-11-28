@@ -1,4 +1,4 @@
-
+if(!document.documentElement.classList.contains('nogl')){
 const T=THREE,OR=0xff5500,SI=0xc4c8cf;
 const LOW=innerWidth<800||(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4;
 const R=new T.WebGLRenderer({canvas:document.getElementById('c'),antialias:!LOW,powerPreference:'high-performance'});
@@ -170,7 +170,7 @@ sunM.position.set(Math.cos(ang)*150,Math.max(el,.02)*100,-150);sunM.visible=el>.
 anim(t);lts.forEach(l=>l.intensity=l.userData.i*(1-ss(45,75,Math.abs(cam.position.z-l.position.z))));stars.position.copy(cam.position);stars.material.opacity=1-w*.95;net.rotation.y=t*.05;turn.rotation.y=t*.4;BR.scale.setScalar(1+.04*Math.sin(t*2));TG.rotation.y=t*.15;BR.rotation.y=t*.08;
 pns.forEach(e=>{const v=e.dataset.s?q:p,o=cl((v-+e.dataset.a)/.025)*cl((+e.dataset.b-v)/.025);e.style.opacity=o;e.style.visibility=o>.01?'visible':'hidden';e.style.transform='translateY('+(1-o)*14+'px)';if(e.classList.contains('data')){e.style.setProperty('--g',o);e.querySelectorAll('.dl').forEach(l=>l.style.strokeDashoffset=1000*(1-o))}});
 sts.forEach((l,i)=>l.classList.toggle('on',q>.02+i*.03));
-sunUI.style.opacity=cl((p-.13)/.02)*cl((.32-p)/.02);sunUI.style.pointerEvents=sunUI.style.opacity>.5?'auto':'none';
+sunUI.style.opacity=cl((p-.13)/.02)*cl((.32-p)/.02);sunUI.style.pointerEvents=sunUI.style.opacity>.5?'auto':'none';sunUI.style.visibility=sunUI.style.opacity>.01?'visible':'hidden';
 bar.style.transform='scaleY('+s+')';
 const lo=cl((p-.93)/.03);tn.forEach((o,i)=>{o.rotation.y=t;o.getWorldPosition(v3);v3.project(cam);const d=tl[i];d.style.left=(v3.x*.5+.5)*innerWidth+'px';d.style.top=(-v3.y*.5+.5)*innerHeight+'px';d.style.opacity=v3.z<1?lo*(1-f):0});
 R.render(S,cam);
@@ -178,3 +178,4 @@ if(++lf%12==0){lx.drawImage(R.domElement,0,0,16,9);const d=innerWidth<800?lx.get
 scr+=(scT-scr)*.2;document.documentElement.style.setProperty('--sc',scr.toFixed(3));
 requestAnimationFrame(frame)}
 requestAnimationFrame(frame);
+}

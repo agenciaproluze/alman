@@ -20,10 +20,11 @@
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
-<canvas id="c" aria-label="Immersive 3D experience"></canvas>
+<canvas id="c" role="img" aria-label="Immersive 3D experience"></canvas>
 <a class="wa" href="https://wa.me/5521965367765?text=Hi%20Alman%20Tech%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener noreferrer" aria-label="Get a quote on WhatsApp"><svg viewBox="0 0 32 32" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" aria-hidden="true"><path d="M4 28l2.2-6.6A12 12 0 1 1 10.8 25.8z"/><path d="M12 11c0 5 4 9 9 9l1.5-2.5-3-1.5-1.2 1.2c-1.500-.6-2.700-1.800-3.300-3.300l1.200-1.200-1.500-3z"/></svg><span>Get a quote</span></a>
 <div id="rail"><i id="bar"></i></div>
-<main id="scroll"></main>
+<div id="scroll" aria-hidden="true"></div>
+<main>
 
 <section class="pn" data-a="-1" data-b=".045">
 <h1>ALMAN<br>TECH</h1><span class="rule"></span>
@@ -106,7 +107,9 @@
 <ul class="feed"><li>Role-based access: owner, sales, support and each AI agent see only what they need</li><li>Every AI action is logged and can be reviewed or undone</li><li>Data encrypted in transit and at rest, isolated per client</li><li>Consent and deletion rules aligned with Brazil’s LGPD</li></ul></div>
 <p class="small">Demo data. Rules are set with you before anything goes live.</p>
 <a class="cta" href="https://wa.me/5521965367765?text=Hi%20Alman%20Tech%2C%20I%27d%20like%20a%20quote." target="_blank" rel="noopener noreferrer">Get a quote on WhatsApp</a>
+<p class="small"><a href="privacy.html">Privacy notice</a></p>
 </section>
+</main>
 <div id="sun"><label for="hr"><span>Time of day</span><output id="hv">17:00</output></label><input id="hr" type="range" min="6" max="20" step=".25" value="17"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
