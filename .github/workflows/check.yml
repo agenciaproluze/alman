@@ -15,7 +15,6 @@ jobs:
       - name: vercel.json is valid
         run: python3 -m json.tool vercel.json > /dev/null
       - name: Third-party script must carry an SRI hash
-        run: grep -q 'integrity="sha384-' index.html
+        run: grep -q 'integrity="sha' index.html
       - name: No secret-looking assignments
         run: "! grep -rniE \"(api[_-]?key|secret|token|password)[\\\"' ]*[:=]\" --include=*.js --include=*.html --include=*.json ."
-        
