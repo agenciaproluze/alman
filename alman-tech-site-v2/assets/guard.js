@@ -1,1 +1,0 @@
-addEventListener('error',function(e){var t=e.target;if(t&&t!==window){if(t.tagName!=='SCRIPT')return}else if(/ResizeObserver/.test(e.message||''))return;document.documentElement.classList.add('nogl')},true);if(matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.classList.add('nogl');
